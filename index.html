@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Elevate your business with our cutting-edge SaaS platform. Streamline operations, boost productivity, and scale effortlessly.">
+    <title>Elevate | Modern Business Solutions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="FavIcon.png">
+</head>
+
+<body>
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo"><span class="logo-icon">◆</span> Elevate</a>
+            <ul class="nav__menu" id="nav-menu">
+                <li><a href="#features" class="nav__link">Features</a></li>
+                <li><a href="#how-it-works" class="nav__link">How It Works</a></li>
+                <li><a href="#pricing" class="nav__link">Pricing</a></li>
+                <li><a href="#about" class="nav__link">About</a></li>
+            </ul>
+            <div class="nav__actions">
+                <a href="#" class="nav__link">Log in</a>
+                <a href="#contact" class="btn btn--primary btn--sm">Get Started</a>
+            </div>
+            <button class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation"><span
+                    class="hamburger"></span></button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="hero">
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <span class="hero__badge">🚀 Now in Public Beta</span>
+                    <h1 class="hero__title">Build Better Products <span class="text-gradient">Faster</span></h1>
+                    <p class="hero__description">The all-in-one platform that helps startups and teams ship faster,
+                        collaborate seamlessly, and scale without the complexity.</p>
+                    <div class="hero__actions">
+                        <a href="#contact" class="btn btn--primary btn--lg">Start Free Trial →</a>
+                        <a href="#how-it-works" class="btn btn--outline btn--lg">See How It Works</a>
+                    </div>
+                    <p class="hero__trust">Trusted by 2,500+ teams</p>
+                    <div class="hero__stats">
+                        <div class="hero__stat"><span class="hero__stat-number">2,500+</span><span
+                                class="hero__stat-label">Active Teams</span></div>
+                        <div class="hero__stat"><span class="hero__stat-number">99.9%</span><span
+                                class="hero__stat-label">Uptime</span></div>
+                        <div class="hero__stat"><span class="hero__stat-number">4.9/5</span><span
+                                class="hero__stat-label">Rating</span></div>
+                    </div>
+                </div>
+                <div class="hero__visual">
+                    <div class="hero__dashboard">
+                        <div class="dashboard__header">
+                            <div class="dashboard__dots"><span></span><span></span><span></span></div>
+                        </div>
+                        <div class="dashboard__content">
+                            <div class="dashboard__cards">
+                                <div class="mini-card">
+                                    <div class="mini-card__icon"><svg width="20" height="20" viewBox="0 0 24 24"
+                                            fill="none" stroke="currentColor" stroke-width="2">
+                                            <polyline points="23 6 13.5 15.5 8.5 10.5 1 18" />
+                                            <polyline points="17 6 23 6 23 12" />
+                                        </svg></div>
+                                    <div class="mini-card__value">+127%</div>
+                                </div>
+                                <div class="mini-card">
+                                    <div class="mini-card__icon"><svg width="20" height="20" viewBox="0 0 24 24"
+                                            fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                                            <circle cx="9" cy="7" r="4" />
+                                            <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" />
+                                        </svg></div>
+                                    <div class="mini-card__value">2.4K</div>
+                                </div>
+                                <div class="mini-card">
+                                    <div class="mini-card__icon"><svg width="20" height="20" viewBox="0 0 24 24"
+                                            fill="none" stroke="currentColor" stroke-width="2">
+                                            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                                        </svg></div>
+                                    <div class="mini-card__value">98%</div>
+                                </div>
+                            </div>
+                            <div class="dashboard__chart">
+                                <div class="chart__bars">
+                                    <div class="chart__bar" style="--h:40%"></div>
+                                    <div class="chart__bar" style="--h:65%"></div>
+                                    <div class="chart__bar" style="--h:45%"></div>
+                                    <div class="chart__bar" style="--h:80%"></div>
+                                    <div class="chart__bar" style="--h:55%"></div>
+                                    <div class="chart__bar" style="--h:90%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="logos">
+            <div class="container">
+                <p class="logos__title">Trusted by innovative teams worldwide</p>
+                <div class="logos__grid">
+                    <div class="logo-item logo-item--stripe"><svg width="24" height="24" viewBox="0 0 24 24"
+                            fill="currentColor">
+                            <path
+                                d="M13.976 9.15c-2.172-.806-3.356-1.426-3.356-2.409 0-.831.683-1.305 1.901-1.305 2.227 0 4.515.858 6.09 1.631l.89-5.494C18.252.975 15.697 0 12.165 0 9.667 0 7.589.654 6.104 1.872 4.56 3.147 3.757 4.992 3.757 7.218c0 4.039 2.467 5.76 6.476 7.219 2.585.92 3.445 1.574 3.445 2.583 0 .98-.84 1.545-2.354 1.545-1.875 0-4.965-.921-6.99-2.109l-.9 5.555C5.175 22.99 8.385 24 11.714 24c2.641 0 4.843-.624 6.328-1.813 1.664-1.305 2.525-3.236 2.525-5.732 0-4.128-2.524-5.851-6.591-7.305z" />
+                        </svg>Stripe</div>
+                    <div class="logo-item logo-item--notion"><svg width="24" height="24" viewBox="0 0 24 24"
+                            fill="currentColor">
+                            <path d="M4 4h7v7H4V4zm0 9h7v7H4v-7zm9-9h7v7h-7V4zm0 9h7v7h-7v-7z" />
+                        </svg>Notion</div>
+                    <div class="logo-item logo-item--slack"><svg width="24" height="24" viewBox="0 0 24 24"
+                            fill="currentColor">
+                            <path
+                                d="M5.042 15.165a2.528 2.528 0 0 1-2.52 2.523A2.528 2.528 0 0 1 0 15.165a2.527 2.527 0 0 1 2.522-2.52h2.52v2.52zm1.271 0a2.527 2.527 0 0 1 2.521-2.52 2.527 2.527 0 0 1 2.521 2.52v6.313A2.528 2.528 0 0 1 8.834 24a2.528 2.528 0 0 1-2.521-2.522v-6.313zM8.834 5.042a2.528 2.528 0 0 1-2.521-2.52A2.528 2.528 0 0 1 8.834 0a2.528 2.528 0 0 1 2.521 2.522v2.52H8.834zm0 1.271a2.528 2.528 0 0 1 2.521 2.521 2.528 2.528 0 0 1-2.521 2.521H2.522A2.528 2.528 0 0 1 0 8.834a2.528 2.528 0 0 1 2.522-2.521h6.312zm10.122 2.521a2.528 2.528 0 0 1 2.522-2.521A2.528 2.528 0 0 1 24 8.834a2.528 2.528 0 0 1-2.522 2.521h-2.522V8.834zm-1.268 0a2.528 2.528 0 0 1-2.523 2.521 2.527 2.527 0 0 1-2.52-2.521V2.522A2.527 2.527 0 0 1 15.165 0a2.528 2.528 0 0 1 2.523 2.522v6.312zm-2.523 10.122a2.528 2.528 0 0 1 2.523 2.522A2.528 2.528 0 0 1 15.165 24a2.527 2.527 0 0 1-2.52-2.522v-2.522h2.52zm0-1.268a2.527 2.527 0 0 1-2.52-2.523 2.526 2.526 0 0 1 2.52-2.52h6.313A2.527 2.527 0 0 1 24 15.165a2.528 2.528 0 0 1-2.522 2.523h-6.313z" />
+                        </svg>Slack</div>
+                    <div class="logo-item logo-item--vercel"><svg width="24" height="24" viewBox="0 0 24 24"
+                            fill="currentColor">
+                            <path d="M24 22.525H0l12-21.05 12 21.05z" />
+                        </svg>Vercel</div>
+                    <div class="logo-item logo-item--linear"><svg width="24" height="24" viewBox="0 0 24 24"
+                            fill="currentColor">
+                            <path d="M3 3h18v18H3V3zm2 2v14h14V5H5z" />
+                        </svg>Linear</div>
+                </div>
+        </section>
+
+        <section class="problem-solution" id="problem">
+            <div class="container">
+                <div class="section__header"><span class="section__label">The Problem</span>
+                    <h2 class="section__title">Traditional tools are slowing you down</h2>
+                </div>
+                <div class="problem-solution__grid">
+                    <div class="problem-card">
+                        <div class="problem-card__icon"><svg width="40" height="40" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                                <polyline points="2 17 12 22 22 17" />
+                                <polyline points="2 12 12 17 22 12" />
+                            </svg></div>
+                        <h3>Scattered Tools</h3>
+                        <p>Juggling between 10+ apps kills productivity.</p>
+                    </div>
+                    <div class="problem-card">
+                        <div class="problem-card__icon"><svg width="40" height="40" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10" />
+                                <polyline points="12 6 12 12 16 14" />
+                            </svg></div>
+                        <h3>Slow Workflows</h3>
+                        <p>Manual processes waste hours every week.</p>
+                    </div>
+                    <div class="problem-card">
+                        <div class="problem-card__icon"><svg width="40" height="40" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24" />
+                                <line x1="1" y1="1" x2="23" y2="23" />
+                            </svg></div>
+                        <h3>No Visibility</h3>
+                        <p>Lack of real-time insights hurts decisions.</p>
+                    </div>
+                </div>
+                <div class="solution-block">
+                    <span class="section__label section__label--accent">The Solution</span>
+                    <h3 class="solution-block__title">One platform to rule them all</h3>
+                    <p>Elevate unifies your entire workflow—project management, collaboration, analytics, and
+                        automation—in one beautiful platform.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="features" id="features">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__label">The details that matter</span>
+                    <h2 class="section__title">Everything you need to scale</h2>
+                    <p class="section__subtitle">Powerful features designed strictly for modern teams.</p>
+                </div>
+                <div class="features__grid">
+                    <div class="feature-card">
+                        <div class="feature-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+                                <line x1="3" y1="9" x2="21" y2="9" />
+                                <line x1="9" y1="21" x2="9" y2="9" />
+                            </svg></div>
+                        <h3>Smart Dashboard</h3>
+                        <p>Real-time analytics and customizable widgets.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                                <circle cx="9" cy="7" r="4" />
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                            </svg></div>
+                        <h3>Team Collaboration</h3>
+                        <p>Real-time editing, comments, and notifications.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                            </svg></div>
+                        <h3>Workflow Automation</h3>
+                        <p>Automate repetitive tasks effortlessly.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                            </svg></div>
+                        <h3>Enterprise Security</h3>
+                        <p>SOC 2 compliant with end-to-end encryption.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="3" />
+                                <path
+                                    d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z" />
+                            </svg></div>
+                        <h3>100+ Integrations</h3>
+                        <p>Connect with Slack, GitHub, Figma, and more.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card__icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="12" y1="20" x2="12" y2="10" />
+                                <line x1="18" y1="20" x2="18" y2="4" />
+                                <line x1="6" y1="20" x2="6" y2="16" />
+                            </svg></div>
+                        <h3>Advanced Analytics</h3>
+                        <p>Deep insights with custom reports.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="how-it-works" id="how-it-works">
+            <div class="container">
+                <div class="section__header"><span class="section__label">How It Works</span>
+                    <h2 class="section__title">Get started in minutes</h2>
+                </div>
+                <div class="steps">
+                    <div class="step">
+                        <div class="step__number">01</div>
+                        <h3>Sign Up & Connect</h3>
+                        <p>Create your account and connect existing tools.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step__number">02</div>
+                        <h3>Customize Workspace</h3>
+                        <p>Set up dashboard, invite team, configure automations.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step__number">03</div>
+                        <h3>Launch & Scale</h3>
+                        <p>Ship faster with collaboration and insights.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials" id="testimonials">
+            <div class="container">
+                <div class="section__header"><span class="section__label">Testimonials</span>
+                    <h2 class="section__title">Loved by teams everywhere</h2>
+                </div>
+                <div class="testimonials__grid">
+                    <div class="testimonial-card">
+                        <div class="testimonial-card__stars">★★★★★</div>
+                        <p>"Elevate transformed how our team works. We shipped 3 months ahead of schedule."</p>
+                        <div class="testimonial-card__author">
+                            <img src="images/sarah.png" alt="Sarah Kim" class="testimonial-card__avatar">
+                            <div><strong>Sarah Kim</strong><span>CTO at TechFlow</span></div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card testimonial-card--featured">
+                        <div class="testimonial-card__stars">★★★★★</div>
+                        <p>"The automation saved us 20+ hours per week. This is the tool every startup needs."</p>
+                        <div class="testimonial-card__author">
+                            <img src="images/michael.png" alt="Michael Johnson" class="testimonial-card__avatar">
+                            <div><strong>Michael Johnson</strong><span>Founder at LaunchPad</span></div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-card__stars">★★★★★</div>
+                        <p>"Finally, a platform that understands modern teams. The UX is phenomenal."</p>
+                        <div class="testimonial-card__author">
+                            <img src="images/emily.png" alt="Emily Wang" class="testimonial-card__avatar">
+                            <div><strong>Emily Wang</strong><span>Product Lead at ScaleUp</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="pricing" id="pricing">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__label">Simple & Fair</span>
+                    <h2 class="section__title">Find the right fit for your team</h2>
+                </div>
+                <div class="pricing__grid">
+                    <div class="pricing-card">
+                        <h3>Starter</h3>
+                        <div class="pricing-card__price"><span class="amount">$0</span>/month</div>
+                        <ul>
+                            <li>✓ Up to 5 members</li>
+                            <li>✓ Basic dashboard</li>
+                            <li>✓ 5 integrations</li>
+                        </ul><a href="#contact" class="btn btn--outline btn--full">Get Started Free</a>
+                    </div>
+                    <div class="pricing-card pricing-card--popular">
+                        <div class="pricing-card__badge">Most Popular</div>
+                        <h3>Pro</h3>
+                        <p class="pricing-card__tagline">Best for growing teams and startups</p>
+                        <div class="pricing-card__price"><span class="amount">$29</span>/month</div>
+                        <ul>
+                            <li>✓ Unlimited members</li>
+                            <li>✓ Advanced analytics</li>
+                            <li>✓ Unlimited integrations</li>
+                            <li>✓ Priority support</li>
+                        </ul><a href="#contact" class="btn btn--primary btn--full">Start Free Trial</a>
+                    </div>
+                    <div class="pricing-card">
+                        <h3>Enterprise</h3>
+                        <div class="pricing-card__price"><span class="amount">Custom</span></div>
+                        <ul>
+                            <li>✓ Everything in Pro</li>
+                            <li>✓ Dedicated manager</li>
+                            <li>✓ Custom SLA</li>
+                            <li>✓ On-premise option</li>
+                        </ul><a href="#contact" class="btn btn--outline btn--full">Contact Sales</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div class="container">
+                <div class="about__grid">
+                    <div class="about__content"><span class="section__label">About Us</span>
+                        <h2 class="section__title">Built by makers, for makers</h2>
+                        <p>We're engineers, designers, and entrepreneurs frustrated with complex tools. So we built
+                            Elevate—powerful enough for enterprise, simple for any team.</p>
+                        <div class="about__values"><span><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <path
+                                        d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                                </svg> Customer First</span><span><svg width="18" height="18" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                                </svg> Ship Fast</span><span><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <path
+                                        d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                                </svg> Quality Obsessed</span></div>
+                    </div>
+                    <div class="about__stats">
+                        <div class="stat-card"><span class="stat-card__number">50K+</span><span>Users</span></div>
+                        <div class="stat-card"><span class="stat-card__number">120+</span><span>Countries</span></div>
+                        <div class="stat-card"><span class="stat-card__number">99.9%</span><span>Uptime</span></div>
+                        <div class="stat-card"><span class="stat-card__number">24/7</span><span>Support</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta" id="contact">
+            <div class="container">
+                <h2 class="cta__title">Ready to elevate your workflow?</h2>
+                <p>Join thousands of teams already using Elevate to ship faster.</p>
+                <form class="cta__form" id="cta-form"><input type="email" placeholder="Enter your work email"
+                        required><button type="submit" class="btn btn--primary">Start Free Trial →</button></form>
+                <p class="cta__note">Free 14-day trial • No credit card required</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand"><a href="#" class="footer__logo"><span class="logo-icon">◆</span> Elevate</a>
+                    <p>The all-in-one platform for modern teams.</p>
+                    <div class="footer__social"><a href="#">𝕏</a><a href="#">in</a><a href="#">◉</a></div>
+                </div>
+                <div class="footer__links">
+                    <div>
+                        <h4>Product</h4><a href="#features">Features</a><a href="#pricing">Pricing</a><a
+                            href="#">Integrations</a>
+                    </div>
+                    <div>
+                        <h4>Company</h4><a href="#about">About</a><a href="#">Blog</a><a href="#">Careers</a>
+                    </div>
+                    <div>
+                        <h4>Resources</h4><a href="#">Docs</a><a href="#">Help</a><a href="#">Contact</a>
+                    </div>
+                    <div>
+                        <h4>Legal</h4><a href="#">Privacy</a><a href="#">Terms</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>© 2026 Elevate. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
